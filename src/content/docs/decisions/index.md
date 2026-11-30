@@ -8,7 +8,7 @@ package stays in that package's own `docs/adr/` and cites these where it relies 
 
 Records 0001 to 0005 are rules of the [civitas](/civitas/) design. Records 0006 to 0010 are
 about the organization: the names the packages take, where they live, and where they are
-listed.
+listed. Records 0011 to 0013 are rules for how every package hands out and judges work.
 
 An accepted record is never rewritten. A change of mind is a new record that supersedes
 the old one.
@@ -25,3 +25,6 @@ the old one.
 | [0008](/decisions/0008-spikyuni-home/) | The agent line moves to spikyuni | Accepted; org superseded by 0009 |
 | [0009](/decisions/0009-cyber-uni-home/) | The agent line moves to cyber-uni and keeps its cyber-* names | Accepted |
 | [0010](/decisions/0010-catalog-lists-shipped-names/) | The cyber-uni catalog lists each plugin under the name it ships | Accepted |
+| [0011](/decisions/0011-goals-and-done-checks-are-settled/) | A request settles only its goal and its done check | Accepted |
+| [0012](/decisions/0012-verdict-carries-identity/) | A verdict carries the identity of what it judged | Accepted |
+| [0013](/decisions/0013-model-choice-and-escalation/) | Model choice has one source, and escalation is only for producing work | Accepted |
