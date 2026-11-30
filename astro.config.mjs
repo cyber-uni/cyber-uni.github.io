@@ -78,6 +78,7 @@ export default defineConfig({
             { label: "0011 Goals and done checks are settled", slug: "decisions/0011-goals-and-done-checks-are-settled" },
             { label: "0012 A verdict carries its identity", slug: "decisions/0012-verdict-carries-identity" },
             { label: "0013 Model choice and escalation", slug: "decisions/0013-model-choice-and-escalation" },
+            { label: "0014 Model tiers", slug: "decisions/0014-model-tiers" },
           ],
         },
       ],
