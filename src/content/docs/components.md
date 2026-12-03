@@ -25,6 +25,7 @@ The Layer column places each package in the [civitas layers](/civitas/layers/).
 | [cyber-slack](https://github.com/cyberuni/cyber-slack) | Store | Slack CLI and MCP server for agents | published 0.1 |
 | [cyber-figma](https://github.com/cyberuni/cyber-figma) | Store | Figma CLI, MCP server, and plugin for agents | published 0.1 |
 | [dna](https://github.com/cyberuni/dna) | Model | Datum Network Architecture: identity, types, and relations across stores | draft spec |
+| [civitas](https://github.com/cyber-uni/civitas) | Product | The Guild: a catalog of personas, commissioned into a repository as name-only skills ([decision 0011](/decisions/0011-civitas-names-a-plugin/)) | design, not published |
 | [cyber-agentkit](https://github.com/cyber-uni/cyber-agentkit) | Foundation | Toolkit for working across agent harnesses | published 0.7 as `@cyberuni/agent-harness` |
 | [universal-plugin](https://github.com/cyberuni/universal-plugin) | Foundation | One plugin manifest, generated for every harness | published 0.15 |
 

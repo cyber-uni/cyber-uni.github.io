@@ -75,6 +75,7 @@ export default defineConfig({
             { label: "0008 Move to spikyuni", slug: "decisions/0008-spikyuni-home" },
             { label: "0009 Move to cyber-uni", slug: "decisions/0009-cyber-uni-home" },
             { label: "0010 Catalog lists shipped names", slug: "decisions/0010-catalog-lists-shipped-names" },
+            { label: "0011 civitas names a plugin", slug: "decisions/0011-civitas-names-a-plugin" },
           ],
         },
       ],
