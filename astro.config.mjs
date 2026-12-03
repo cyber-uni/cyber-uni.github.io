@@ -59,6 +59,20 @@ export default defineConfig({
             { label: "Layers", slug: "civitas/layers" },
             { label: "Using parts on their own", slug: "civitas/independent-use" },
             { label: "Fleet vocabulary", slug: "civitas/vocabulary" },
+            {
+              label: "The Motive Model",
+              items: [
+                { label: "Overview", slug: "civitas/motive-model/overview" },
+                { label: "Positions Are Not Roles", slug: "civitas/motive-model/positions-are-not-roles" },
+                { label: "The Four Actors", slug: "civitas/motive-model/four-actors" },
+                { label: "Two Faces and the Gate", slug: "civitas/motive-model/faces-and-the-gate" },
+                { label: "Delegates and Surfaces", slug: "civitas/motive-model/delegates-and-surfaces" },
+                { label: "Variants and How People Grow", slug: "civitas/motive-model/variants" },
+                { label: "Scenarios", slug: "civitas/motive-model/scenarios" },
+                { label: "Recursion", slug: "civitas/motive-model/recursion" },
+                { label: "Glossary", slug: "civitas/motive-model/glossary" },
+              ],
+            },
           ],
         },
         {

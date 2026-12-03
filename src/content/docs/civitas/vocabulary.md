@@ -21,6 +21,10 @@ The current release of cyberfleet treats each worktree session as a ship. Tracke
 A **ship** is a project. The Captain's home is the project's default checkout, and Pods
 work in separate worktrees of it.
 
+These are positions in the fleet. The [Motive Model](/civitas/motive-model/) describes the
+four motives (Oracle, Builder, Architect, Strategist) that a person or an agent holds when
+it does the work, which is a separate axis from these positions.
+
 ## Units of work
 
 **A mission** is a piece of work, independent of any repository. It usually starts from a
