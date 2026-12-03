@@ -24,6 +24,8 @@ The plugin is designed, not built or published.
 
 - **The repository `cyber-uni/civitas` will ship a plugin named `civitas`.** It is the Guild of
   personas.
+- **The npm package is `civitas`, unscoped.** Package, plugin, and repository share one
+  name, and the package is unscoped as 0009 asks.
 - **civitas remains the name of the design.** The plugin is one package in the design, not
   the design packaged. Installing it does not install the layers, vocabulary, or rules.
 - **The fleet keeps its nautical vocabulary.** cyberfleet's crew, Tavern, and Crimp stay as
@@ -34,6 +36,8 @@ Rejected:
 | Option | Why not |
 | --- | --- |
 | Keep civitas design-only and name the plugin something else, such as `cyber-crew` | The personas already carry civitas's city theme (guild, commission, automaton), and they are useful on their own. A second name would split one idea across two. |
+| Publish the package as `cyber-civitas` | It revives the brand 0006 retired. |
+| Publish the package as `@cyber-uni/civitas` | 0009 makes npm package names unscoped. |
 
 ## Consequences
 
