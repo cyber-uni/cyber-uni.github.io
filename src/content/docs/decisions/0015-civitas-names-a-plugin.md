@@ -1,5 +1,5 @@
 ---
-title: "0011: civitas also names an agent plugin, the Guild of personas"
+title: "0015: civitas also names an agent plugin, the Guild of personas"
 description: "The civitas repository will ship a plugin named civitas. civitas stays the name of the design; the plugin is one package in it."
 ---
 
