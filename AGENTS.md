@@ -18,8 +18,10 @@ The site covers two things. Keep them apart in every page you write.
   the home page, `about.md`, and `components.md`.
 - **civitas is the design** behind how those packages fit together: the layers, the
   vocabulary, and the rules no single package decides. Its pages live under
-  `src/content/docs/civitas/` (served at `/civitas/`) and say civitas. Civitas is a design,
-  not a package; nothing installs it.
+  `src/content/docs/civitas/` (served at `/civitas/`) and say civitas. Civitas is a design;
+  nothing installs it. The civitas repository also designs a plugin named civitas, the Guild
+  of personas (decision 0015). Say "the civitas plugin" for the plugin and "civitas" for the
+  design.
 
 "cyber-civitas" stays retired as a brand (decision 0006). Write "civitas" for the design.
 

@@ -93,6 +93,7 @@ export default defineConfig({
             { label: "0012 A verdict carries its identity", slug: "decisions/0012-verdict-carries-identity" },
             { label: "0013 Model choice and escalation", slug: "decisions/0013-model-choice-and-escalation" },
             { label: "0014 Model tiers", slug: "decisions/0014-model-tiers" },
+            { label: "0015 civitas names a plugin", slug: "decisions/0015-civitas-names-a-plugin" },
           ],
         },
       ],
