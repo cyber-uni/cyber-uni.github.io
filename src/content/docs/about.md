@@ -7,7 +7,7 @@ cyber-uni is the GitHub organization for unional's line of AI coding agent plugi
 plugins are designed to work across agent harnesses, such as Claude Code, Cursor, Codex,
 and GitHub Copilot CLI.
 
-The plugins follow one design, [civitas](/civitas/): the layers, vocabulary, and rules that
+The plugins follow one design, [civitas](/civitas/design/): the layers, vocabulary, and rules that
 let separate packages fit together. This organization publishes the packages; civitas is
 how they are designed.
 
