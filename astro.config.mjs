@@ -4,15 +4,16 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
 
 // This is the org's root Pages site (`<org>.github.io`), so it is served at `/` and needs no
-// `base`. Internal links in content are bare paths (`/civitas/layers/`).
+// `base`. Internal links in content are bare paths (`/components/`).
 export default defineConfig({
   site: "https://cyber-uni.github.io",
-  // The civitas pages moved under /civitas/; the old paths keep working.
+  // The civitas pages live in the civitas repository's own site, which GitHub Pages serves under
+  // /civitas/ on this host. The old paths of this site keep working.
   redirects: {
-    "/what-is": "/civitas/",
-    "/architecture/layers": "/civitas/layers/",
-    "/architecture/independent-use": "/civitas/independent-use/",
-    "/architecture/vocabulary": "/civitas/vocabulary/",
+    "/what-is": "/civitas/design/",
+    "/architecture/layers": "/civitas/design/layers/",
+    "/architecture/independent-use": "/civitas/design/independent-use/",
+    "/architecture/vocabulary": "/civitas/design/vocabulary/",
   },
   vite: {
     plugins: [tailwindcss()],
@@ -55,24 +56,12 @@ export default defineConfig({
         {
           label: "Civitas",
           items: [
-            { label: "What is civitas", slug: "civitas" },
-            { label: "Layers", slug: "civitas/layers" },
-            { label: "Using parts on their own", slug: "civitas/independent-use" },
-            { label: "Fleet vocabulary", slug: "civitas/vocabulary" },
-            {
-              label: "The Motive Model",
-              items: [
-                { label: "Overview", slug: "civitas/motive-model/overview" },
-                { label: "Positions Are Not Roles", slug: "civitas/motive-model/positions-are-not-roles" },
-                { label: "The Four Actors", slug: "civitas/motive-model/four-actors" },
-                { label: "Two Faces and the Gate", slug: "civitas/motive-model/faces-and-the-gate" },
-                { label: "Delegates and Surfaces", slug: "civitas/motive-model/delegates-and-surfaces" },
-                { label: "Variants and How People Grow", slug: "civitas/motive-model/variants" },
-                { label: "Scenarios", slug: "civitas/motive-model/scenarios" },
-                { label: "Recursion", slug: "civitas/motive-model/recursion" },
-                { label: "Glossary", slug: "civitas/motive-model/glossary" },
-              ],
-            },
+            { label: "What is civitas", link: "/civitas/design/" },
+            { label: "Layers", link: "/civitas/design/layers/" },
+            { label: "Using parts on their own", link: "/civitas/design/independent-use/" },
+            { label: "Fleet vocabulary", link: "/civitas/design/vocabulary/" },
+            { label: "The Motive Model", link: "/civitas/design/motive-model/overview/" },
+            { label: "The civitas plugin", link: "/civitas/" },
           ],
         },
         {

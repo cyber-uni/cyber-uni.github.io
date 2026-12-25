@@ -5,22 +5,23 @@ Guidance for AI coding assistants working in this repository.
 ## What this repo is
 
 The organization site for cyber-uni, an Astro + Starlight site served at
-`https://cyber-uni.github.io`. It holds what spans packages: the layer architecture,
-the fleet vocabulary, the component index, and cross-package decision records. A package's
+`https://cyber-uni.github.io`. It holds what spans packages: the component index and
+cross-package decision records. A package's
 own behavior is documented in that package's repository, not here.
 
 ## The org and civitas
 
-The site covers two things. Keep them apart in every page you write.
+Keep two things apart in every page you write.
 
 - **cyber-uni is the organization.** It publishes the cyber-* agent plugins. Pages
   about who publishes, what the plugins are, and where to get them say cyber-uni:
   the home page, `about.md`, and `components.md`.
 - **civitas is the design** behind how those packages fit together: the layers, the
-  vocabulary, and the rules no single package decides. Its pages live under
-  `src/content/docs/civitas/` (served at `/civitas/`) and say civitas. Civitas is a design;
-  nothing installs it. The civitas repository also designs a plugin named civitas, the Guild
-  of personas (decision 0015). Say "the civitas plugin" for the plugin and "civitas" for the
+  vocabulary, and the rules no single package decides. Its pages live in the
+  [civitas repository](https://github.com/cyber-uni/civitas), whose site GitHub Pages serves
+  under `/civitas/` on this host; add no page under that path here, since it would be
+  unreachable. Civitas is a design; nothing installs it. That repository also ships a plugin
+  named civitas, the Guild of personas (decision 0015). Say "the civitas plugin" for the plugin and "civitas" for the
   design.
 
 "cyber-civitas" stays retired as a brand (decision 0006). Write "civitas" for the design.
@@ -43,7 +44,7 @@ pnpm typecheck    # astro check, 0 errors
 
 ## Conventions
 
-- **Root Pages site, no base path.** Internal links are bare paths (`/civitas/layers/`).
+- **Root Pages site, no base path.** Internal links are bare paths (`/components/`).
 - **The sidebar is explicit** in `astro.config.mjs`. A page without an entry there ships
   unreachable.
 - **Plugin names.** Use the cyber-* names the packages ship under (decision 0009). The
@@ -70,11 +71,7 @@ The `u` is a stroke of width 12 (`M44 66v8a20 20 0 0 0 40 0v-8`); the spark is f
 (`M64 30q2 9 10 10.5q-8 1.5-10 10.5q-2-9-10-10.5q8-1.5 10-10.5Z`). The light and dark files
 use ink `#10111a` and `#f7f8f8`.
 
-Civitas has its own mark, used only on the civitas pages: three citizens, the front one an
-agent whose head is the AI spark, inside the same frame. It was the cyber-civitas mark before
-decision 0006. Its files are `src/assets/civitas-light.svg` and `src/assets/civitas-dark.svg`.
-The two figures behind are cut by a mask so a gap separates them from the front figure; keep
-the mask when editing the shapes. The org logo, favicon, and avatars stay the `u` mark.
+Civitas has its own mark, kept in the civitas repository. The org logo, favicon, and avatars stay the `u` mark.
 
 A glyph change touches all three SVGs, `public/img/logo.svg`, `src/assets/logo-light.svg` and
 `src/assets/logo-dark.svg`, and the two org avatar renders, `brand/org-avatar-light.png` and

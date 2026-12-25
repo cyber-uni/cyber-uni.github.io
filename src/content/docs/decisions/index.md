@@ -6,7 +6,7 @@ description: Decisions that span more than one package, from the civitas rules t
 These records hold the rules no single package can decide alone. A decision inside one
 package stays in that package's own `docs/adr/` and cites these where it relies on them.
 
-Records 0001 to 0005 are rules of the [civitas](/civitas/) design. Records 0006 to 0010 are
+Records 0001 to 0005 are rules of the [civitas](/civitas/design/) design. Records 0006 to 0010 are
 about the organization: the names the packages take, where they live, and where they are
 listed. Records 0011 to 0014 are rules for how every package hands out and judges work.
 Record 0015 is about the civitas name itself.
