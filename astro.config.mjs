@@ -2,11 +2,14 @@
 import starlight from "@astrojs/starlight";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
+import { previewBase } from "./scripts/preview-base.mjs";
 
 // This is the org's root Pages site (`<org>.github.io`), so it is served at `/` and needs no
 // `base`. Internal links in content are bare paths (`/components/`).
 export default defineConfig({
   site: "https://cyber-uni.github.io",
+  // A PR preview builds under /pr-preview/pr-<n>/, passed in SITE_BASE. The main deploy sets none.
+  base: process.env.SITE_BASE,
   // The civitas pages live in the civitas repository's own site, which GitHub Pages serves under
   // /civitas/ on this host. The old paths of this site keep working.
   redirects: {
@@ -87,5 +90,6 @@ export default defineConfig({
         },
       ],
     }),
+    previewBase(),
   ],
 });
