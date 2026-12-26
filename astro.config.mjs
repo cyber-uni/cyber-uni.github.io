@@ -2,7 +2,6 @@
 import starlight from "@astrojs/starlight";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
-import { previewBase } from "./scripts/preview-base.mjs";
 
 // This is the org's root Pages site (`<org>.github.io`), so it is served at `/` and needs no
 // `base`. Internal links in content are bare paths (`/components/`).
@@ -90,6 +89,5 @@ export default defineConfig({
         },
       ],
     }),
-    previewBase(),
   ],
 });
