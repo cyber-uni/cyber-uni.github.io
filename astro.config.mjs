@@ -7,6 +7,8 @@ import { defineConfig } from "astro/config";
 // `base`. Internal links in content are bare paths (`/components/`).
 export default defineConfig({
   site: "https://cyber-uni.github.io",
+  // A PR preview builds under /pr-preview/pr-<n>/, passed in SITE_BASE. The main deploy sets none.
+  base: process.env.SITE_BASE,
   // The civitas pages live in the civitas repository's own site, which GitHub Pages serves under
   // /civitas/ on this host. The old paths of this site keep working.
   redirects: {
